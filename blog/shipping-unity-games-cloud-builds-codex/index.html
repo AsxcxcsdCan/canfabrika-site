@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shipping three Unity games: cloud builds and working with Codex | Can Fabrika</title>
+<meta name="description" content="Lessons from releasing Paw &amp; Sword, REZİL and Whisker Hollow: cloud build minutes, App Store uploads, verification, and working with Codex.">
+<link rel="canonical" href="https://www.canfabrika.com/blog/shipping-unity-games-cloud-builds-codex/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#2A1838">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Can Fabrika"><meta name="application-name" content="Can Fabrika">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Can Fabrika">
+<meta property="og:title" content="Shipping three Unity games: cloud builds and working with Codex"><meta property="og:description" content="Lessons from releasing Paw &amp; Sword, REZİL and Whisker Hollow: cloud build minutes, App Store uploads, verification, and working with Codex.">
+<meta property="og:url" content="https://www.canfabrika.com/blog/shipping-unity-games-cloud-builds-codex/"><meta property="og:image" content="https://www.canfabrika.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="article:published_time" content="2026-12-02"><meta property="article:author" content="Can">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/img/icons/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/pixelify.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Shipping three Unity games: cloud builds and working with Codex", "description": "Lessons from releasing Paw & Sword, REZİL and Whisker Hollow: cloud build minutes, App Store uploads, verification, and working with Codex.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Can"}, "publisher": {"@type": "Organization", "name": "Can Fabrika"}, "mainEntityOfPage": "https://www.canfabrika.com/blog/shipping-unity-games-cloud-builds-codex/"}</script><meta name="google-site-verification" content="omlJJhKDroRbwBHp-f-Joc5zq-EFIKVsDdQLzzSmENg"><meta name="google-adsense-account" content="ca-pub-7863089077580116">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="/"><img class="px" src="/img/mark.webp" width="44" height="39" alt="">Can Fabrika</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+    <div class="links" id="site-links"><a href="/#games">Games</a><a href="/blog/" aria-current="page">Blog</a><a href="/#youtube">YouTube</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+      
+    </div>
+  </nav>
+</header><main id="main">
+  <section class="g-hero post-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Can Fabrika</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Shipping three Unity games: cloud builds and working with Codex</li></ol></nav>
+      <span class="eyebrow">Devlog · Studio</span>
+      <h1>Shipping three Unity games: cloud builds and working with Codex</h1>
+      <p class="lead">Lessons from releasing Paw &amp; Sword, REZİL and Whisker Hollow: cloud build minutes, App Store uploads, verification, and working with Codex.</p>
+      <p class="post-meta">By <span class="byline">Can · Can Fabrika</span> · <time datetime="2026-12-02">2 December 2026</time> · 5 min read</p>
+    </div>
+  </section>
+  <section class="post-sec">
+    <div class="wrap">
+      <article class="post">
+<p>Publishing three mobile games made the release pipeline as important as the games themselves. Paw &amp; Sword, REZİL and Whisker Hollow each needed a signed iOS build, accurate store details and an Apple review submission.</p><h2>Cloud build minutes are a budget</h2><p>Unity Build Automation made iOS builds possible from a Windows workstation. Failed uploads still consumed Mac build time, and the monthly free allowance ran out. Checking versions, credentials and build configuration before starting a cached build helped us use the budget more deliberately.</p><h2>A successful build is not a published game</h2><p>One Whisker Hollow build completed its game package but failed when the upload script could not authenticate. Retaining the signed package made it possible to upload it separately, without compiling the game again. Apple still had to process the build before it could be attached to a release and submitted for review.</p><h2>What Codex helped with</h2><p>Codex helped inspect logs, prepare store metadata, verify package versions and work through the upload. The useful habit was checking the result at each step. A green build, an accepted upload, Apple review and a public listing are separate milestones. Human decisions and account access still matter.</p><h2>Privacy and storefronts need the same attention as code</h2><p>Ads changed Whisker Hollow’s privacy information, so the App Store label and privacy policy needed to reflect the release. Regional availability and local requirements can block submission, too. We removed mainland China from the initial Whisker release while its requirements remain unresolved.</p><h2>Where to play</h2><p>Find <a href="/games/paw-and-sword/">Paw &amp; Sword</a>, <a href="/games/rezil/">REZİL</a> and <a href="/games/whisker-hollow/">Whisker Hollow</a> on their game pages. Each page links to the iPhone release and its current status.</p>
+</article>
+      <nav class="post-foot" aria-label="Read next">
+        <p class="post-game"><strong>The game:</strong> <a href="/games/whisker-hollow/">Whisker Hollow game page ▸</a></p>
+        <h2>Read next</h2>
+        <ul class="post-list"><li class="pxbox"><article><p class="post-meta"><time datetime="2026-12-02">2 December 2026</time> · 5 min read</p><h3><a href="/blog/why-im-building-paw-and-sword/">Why I'm building Paw &amp; Sword</a></h3><p>What Evil Hunter Tycoon got right, what I want to make bigger, and why watching the battles is the real game.</p></article></li><li class="pxbox"><article><p class="post-meta"><time datetime="2026-12-02">2 December 2026</time> · 5 min read</p><h3><a href="/blog/writing-rezil-in-10-languages/">Writing REZİL in 10 languages, from scratch</a></h3><p>A translated joke keeps its meaning and loses its punch. Why every REZİL deck is written from scratch in its own language.</p></article></li></ul>
+        <a class="btn alt" href="/blog/">◂ Back to all posts</a>
+      </nav>
+    </div>
+  </section>
+  <section class="contact below" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-grid">
+      <div class="sign reveal">
+        <img src="/img/mascot.webp" width="720" height="528" loading="lazy" decoding="async" alt="Can Fabrika mascot: a purple cat engineer with goggles and a wrench, leaning on a wooden sign">
+        <div class="sign-text" aria-hidden="true">Say hi!</div>
+      </div>
+      <div class="reveal">
+        <h2 id="contact-h">The door is open</h2>
+        <p class="lead">Players, press, publishers and collabs: all welcome.</p>
+        <div class="contact-links">
+          <a class="btn alt" href="mailto:admin@canfabrika.com">✉ admin@canfabrika.com</a>
+          <a class="btn alt" href="https://www.linkedin.com/in/canberkd" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn red" href="https://www.youtube.com/results?search_query=Kendi+Kendime+Hikayeler" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main><footer>
+  <div class="wrap foot">
+    <span style="display:flex;align-items:center;gap:10px"><img class="px" src="/img/mark.webp" width="34" height="30" alt="">© <span id="yr">2026</span> Can Fabrika · İstanbul</span>
+    <nav aria-label="Footer"><a href="/games/paw-and-sword/">Paw &amp; Sword</a> <a href="/games/rezil/">REZİL</a> <a href="/games/whisker-hollow/">Whisker Hollow</a> <a href="/blog/">Blog</a> <a href="mailto:admin@canfabrika.com">admin@canfabrika.com</a> <a href="/press/">Press kit</a> <a href="https://www.youtube.com/results?search_query=Kendi+Kendime+Hikayeler" rel="noopener">YouTube</a> <a href="/support/">Support</a> <a href="/impressum/">Imprint</a> <a href="/privacy/">Privacy</a></nav>
+    <span>Made with love and pixels.</span>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body></html>
