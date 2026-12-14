@@ -4,7 +4,7 @@
 
 ## Games
 - [Paw & Sword](https://www.canfabrika.com/games/paw-and-sword/): Pixel-art idle tycoon RPG. A busy town of heroes who hunt monsters together, loot, raids and boss walls. For fans of Evil Hunter Tycoon and Kairosoft games.
-- [REZİL](https://www.canfabrika.com/games/rezil/): 16+ party card game for phones in the spirit of Cards Against Humanity. Room codes, bots, decks written natively in 10 languages (incl. Turkish, German, English), country, expat (gurbetçi) and office decks.
+- [REZİL](https://www.canfabrika.com/games/rezil/): 16+ party card game for phones. Absurd “Who would…?” questions answered with names: world stars, each country's own celebrities and iconic characters, plus a Joker card to write in any name. Room codes, bots, 14 languages (incl. Turkish, German, English).
 - [Whisker Hollow](https://www.canfabrika.com/games/whisker-hollow/): Cozy cat-themed pixel-art town and dungeon manager. iPhone first.
 
 ## Languages
@@ -26,6 +26,7 @@ English (/), Turkish (/tr/), German (/de/), Dutch (/nl/), Danish (/da/), Swedish
 - [The mid-game gold problem and how Hero Training fixed it](https://www.canfabrika.com/blog/mid-game-gold-problem-hero-training/): Gold was piling up with nothing to buy. Here is how a training feature with an escalating daily price gave it a job without breaking the boss walls.
 - [Boss walls, the Boss Horn and losing fairly](https://www.canfabrika.com/blog/boss-walls-boss-horn-losing-fairly/): Some bosses are meant to stop you for a while. The trick is making a loss feel like information, not punishment.
 - [Rare heroes on purpose: summons, pity timers and why heroes never leave](https://www.canfabrika.com/blog/rare-heroes-summons-pity-timers/): Rarity makes moments. A pity timer keeps the worst case known, and a no-leaving rule keeps the heroes you love.
+- [REZİL 1.3: “Who would…?” questions, real names and a Joker card](https://www.canfabrika.com/blog/rezil-1-3-who-would-joker/): Why REZİL switched to absurd “Who would…?” questions answered with names, and what the Joker card does.
 - [Writing REZİL in 10 languages, from scratch](https://www.canfabrika.com/blog/writing-rezil-in-10-languages/): A translated joke keeps its meaning and loses its punch. Why every REZİL deck is written from scratch in its own language.
 - [Inside a REZİL deck: what makes a card funny](https://www.canfabrika.com/blog/inside-a-rezil-deck-funny-cards/): Two prompt shapes that work, four kinds of answer that win, and how the expat and office decks are put together.
 - [Small rules, big laughs: REZİL's scoring and the cut reverse round](https://www.canfabrika.com/blog/rezil-rules-scoring-reverse-round/): Why a worst-answer-wins round was cut, how points and Crowd Pick work, and why party rules should fit in one sentence.
