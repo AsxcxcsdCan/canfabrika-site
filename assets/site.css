@@ -298,3 +298,7 @@ input,select,textarea{font-size:16px}
 @media (hover:hover){.post-list li{transition:transform .2s ease}.post-list li:hover{transform:translateY(-3px)}}
 .post-list.cols{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));max-width:none;margin:26px 0 22px}
 .devlog{border-top:4px solid var(--ink)}
+/* Dev log on the game pages. */
+#devlog summary{gap:12px}
+.log-older>summary{margin-bottom:16px}
+.log-older details:not([open])>summary:after{content:"+"}
